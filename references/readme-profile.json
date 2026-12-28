@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 006｜Negative-Space Theater: reduces a photo to a small, instantly recognisable subject — about a tenth to a fifth of the design — drawn with thin, slightly unsteady hand lines and a few clear flat acrylic colour blocks (four main colours at most, taken from the photo) on rough white or pale paper with 80–90% empty space, only a hint of setting, visible paper grain and hand-painted edges, and a little airy text such as a title, object name, place, year or number, like an art-book or picture-book cover; it avoids coloured pencil, crayon, watercolour washes, pure line art, oil painting, smooth digital and 3D looks. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-006 or asks for small-subject, big-whitespace acrylic book-cover illustration from a photo.",
-  "short_description": "留白小剧场：把照片提炼成小主体、大留白、丙烯平涂的纸感艺术书封",
+  "short_description": "粗纸细线画·丙烯平涂·艺术书函套：把照片提炼成小主体、大留白、丙烯平涂的纸感艺术书封",
   "zh-CN": {
-    "name": "留白小剧场",
+    "name": "粗纸细线画·丙烯平涂·艺术书函套",
+    "old_name": "留白小剧场",
+    "open": "粗糙的米白纸正中，缩着一小块手绘彩画，细线勾出轮廓，再把三四种丙烯色块实打实地涂上去。",
+    "points": [
+      {
+        "title": "蓝墙变成粗棉纸卡",
+        "text": "白窗那张里的蓝墙，被一块带毛边的蓝丙烯收成了一小方，干刷的颜料盖不住粗纸的颗粒。这么换了材质，就像书店里的粗棉纸卡，摸上去干爽又带点涩。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "把奔跑写成田野调查",
+        "text": "画里越活泼，底下的字就越正经。抱玫瑰那张里，女孩腾空往前奔，底下却标着「Field Study」和编号。动和静这么对着来，就把抓拍写成了田野调查。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "只写「水彩手绘」，很容易画成湿水彩或者光滑的数码图。把分工写清楚就行：细线只负责勾结构，主体靠三四种丙烯平涂撑起来，再留出纸纹和毛边，把水彩晕染明确排除掉。",
+    "trick_prompt": "粗糙米白纸底极简手绘，主体缩在中央。纤细手绘线勾结构，不超过四种丙烯平涂色块立主体，保留纸纹毛边，避免水彩晕染和光滑数码感。",
+    "when": "动作舒展、颜色干净的照片：奔跑的人、蓝墙白窗、侧脸肖像，拿名画来用也行。",
     "tagline": "把照片提炼成一个小小的主体，放在大片纸面留白里，像一本艺术书的封面。",
     "look": "照片里最关键的主体被删繁就简，用纤细、略不稳的手绘线勾出结构，再用少量鲜明完整的丙烯平涂色块立起来，一眼就能认出。主体只占设计的一到两成，四周是粗糙白纸或浅色纸的大片留白，环境只用一两笔线或色面暗示。颜色从照片里压缩成不超过四种，保留纸张颗粒、手涂痕迹和不规则边缘。文字少而疏朗，可以是标题、对象名、地点、年份、编号或一句短句。",
     "traits": [
