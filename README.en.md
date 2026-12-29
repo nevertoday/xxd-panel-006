@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 006｜Negative-Space Theater
+# XXD Panel 006｜Rough-Paper Line Art · Flat Acrylic · Art Book Slipcase
 
 **Reduces a photo to one small subject on a vast field of paper, like the cover of an art book.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A small hand-drawn illustration sits right in the centre of rough off-white paper. Fine lines trace the outlines, and then three or four flat acrylic colours fill them in solidly.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2089997569829093688"><img src="./assets/examples/sample-03.jpg" alt="From blue wall to cotton-paper card"></a><br><strong>From blue wall to cotton-paper card</strong><br>In the white-window poster, the blue wall is compressed into a small patch of flat blue acrylic with rough, irregular edges. The dry-brushed paint never quite hides the rough paper grain underneath. That change of surface gives it the feel of a cotton-paper card from a bookshop, dry to the touch with a slight tooth.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2089997569829093688"><img src="./assets/examples/sample-02.jpg" alt="Turning a run into a field study"></a><br><strong>Turning a run into a field study</strong><br>In the piece with the person carrying roses, a lively drawing sits above very serious text. They leap forward in mid-stride, yet the caption below reads “Field Study” with a number. Setting motion against stillness like this turns a candid snapshot into a field study.</td>
+  </tr>
+</table>
+
+**Steal this trick:** If you only ask for “hand-painted watercolour”, the model easily drifts into wet washes or a smooth digital illustration. Give each element its own job instead: fine lines handle only the structure, while three or four flat acrylic colours build the subject. Keep the paper grain and slightly irregular edges visible, and explicitly rule out watercolour bleeding.
+
+Copy this line:
+
+> Minimal hand-drawn illustration on rough off-white paper, with the subject kept small in the centre. Fine hand-drawn lines indicate the structure, and flat acrylic blocks in no more than 4 colours build the subject. Keep the paper grain and slightly irregular edges, and avoid watercolour bleeding and a smooth digital look.
+
+**When to use it:** Photos with relaxed, expansive poses and clean colours: someone running, a white window on a blue wall, or a side-profile portrait. Famous paintings work too.
+
+**Formerly:** Negative-Space Theater<br>**Keywords:** 80–90% whitespace · Thin hand line · Four colours or fewer · Flat acrylic · Cover design
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 006 prompt.
 
-- **What it looks like:** The key subject is stripped of clutter, its structure sketched in thin, slightly unsteady hand lines and built up with a few bold, solid patches of flat acrylic, so it is recognisable at a glance. It takes up only a tenth to a fifth of the design, surrounded by wide rough white or pale paper, with the setting suggested by a line or a single colour plane. Colours from the photo are pared down to four at most, keeping paper grain, hand-painted marks and uneven edges. Text is sparse and airy: a title, the object's name, a place, a year, a number or a short line.
-- **Keywords:** 80–90% whitespace · Thin hand line · Four colours or fewer · Flat acrylic · Cover design
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

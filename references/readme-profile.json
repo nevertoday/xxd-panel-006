@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 006｜Negative-Space Theater: reduces a photo to a small, instantly recognisable subject — about a tenth to a fifth of the design — drawn with thin, slightly unsteady hand lines and a few clear flat acrylic colour blocks (four main colours at most, taken from the photo) on rough white or pale paper with 80–90% empty space, only a hint of setting, visible paper grain and hand-painted edges, and a little airy text such as a title, object name, place, year or number, like an art-book or picture-book cover; it avoids coloured pencil, crayon, watercolour washes, pure line art, oil painting, smooth digital and 3D looks. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-006 or asks for small-subject, big-whitespace acrylic book-cover illustration from a photo.",
+  "skill_description": "XXD Panel 006｜Rough-Paper Line Art · Flat Acrylic · Art Book Slipcase: reduces a photo to a small, instantly recognisable subject — about a tenth to a fifth of the design — drawn with thin, slightly unsteady hand lines and a few clear flat acrylic colour blocks (four main colours at most, taken from the photo) on rough white or pale paper with 80–90% empty space, only a hint of setting, visible paper grain and hand-painted edges, and a little airy text such as a title, object name, place, year or number, like an art-book or picture-book cover; it avoids coloured pencil, crayon, watercolour washes, pure line art, oil painting, smooth digital and 3D looks. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-006 or asks for small-subject, big-whitespace acrylic book-cover illustration from a photo. Formerly Negative-Space Theater.",
   "short_description": "粗纸细线画·丙烯平涂·艺术书函套：把照片提炼成小主体、大留白、丙烯平涂的纸感艺术书封",
   "zh-CN": {
     "name": "粗纸细线画·丙烯平涂·艺术书函套",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Negative-Space Theater",
+    "name": "Rough-Paper Line Art · Flat Acrylic · Art Book Slipcase",
+    "old_name": "Negative-Space Theater",
+    "open": "A small hand-drawn illustration sits right in the centre of rough off-white paper. Fine lines trace the outlines, and then three or four flat acrylic colours fill them in solidly.",
+    "points": [
+      {
+        "title": "From blue wall to cotton-paper card",
+        "text": "In the white-window poster, the blue wall is compressed into a small patch of flat blue acrylic with rough, irregular edges. The dry-brushed paint never quite hides the rough paper grain underneath. That change of surface gives it the feel of a cotton-paper card from a bookshop, dry to the touch with a slight tooth.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "Turning a run into a field study",
+        "text": "In the piece with the person carrying roses, a lively drawing sits above very serious text. They leap forward in mid-stride, yet the caption below reads “Field Study” with a number. Setting motion against stillness like this turns a candid snapshot into a field study.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "If you only ask for “hand-painted watercolour”, the model easily drifts into wet washes or a smooth digital illustration. Give each element its own job instead: fine lines handle only the structure, while three or four flat acrylic colours build the subject. Keep the paper grain and slightly irregular edges visible, and explicitly rule out watercolour bleeding.",
+    "trick_prompt": "Minimal hand-drawn illustration on rough off-white paper, with the subject kept small in the centre. Fine hand-drawn lines indicate the structure, and flat acrylic blocks in no more than 4 colours build the subject. Keep the paper grain and slightly irregular edges, and avoid watercolour bleeding and a smooth digital look.",
+    "when": "Photos with relaxed, expansive poses and clean colours: someone running, a white window on a blue wall, or a side-profile portrait. Famous paintings work too.",
     "tagline": "Reduces a photo to one small subject on a vast field of paper, like the cover of an art book.",
     "look": "The key subject is stripped of clutter, its structure sketched in thin, slightly unsteady hand lines and built up with a few bold, solid patches of flat acrylic, so it is recognisable at a glance. It takes up only a tenth to a fifth of the design, surrounded by wide rough white or pale paper, with the setting suggested by a line or a single colour plane. Colours from the photo are pared down to four at most, keeping paper grain, hand-painted marks and uneven edges. Text is sparse and airy: a title, the object's name, a place, a year, a number or a short line.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "余白の小劇場",
-    "tagline": "写真を一つの小さな主役にまとめ、広い紙の余白に置いて、アートブックの表紙のようにします。",
+    "name": "粗い紙の細線画・アクリルのベタ塗り・アートブックの函",
+    "old_name": "余白の小劇場",
+    "open": "粗い生成り色の紙の真ん中に、小さな手描きのイラストがちょこんと収まっています。繊細な線で輪郭を描き、3〜4色のアクリルのベタ塗りで色面をしっかり乗せています。",
+    "points": [
+      {
+        "title": "青い壁がコットン紙のカードに",
+        "text": "白い窓の1枚では、一面の青い壁が、縁のかすれたブルーのアクリル絵具の小さな四角に収まっています。ドライブラシで乗せた絵具の下から、粗い紙の目が見えています。こうして質感を変えると、書店に並ぶコットン紙のカードのようで、乾いた手触りに少しひっかかりがありそうです。",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "走る姿を現地調査に",
+        "text": "バラを抱えた1枚は、絵の軽やかさに対して、下の文字がとても真面目です。人が両足を宙に浮かせて前へ走っているのに、下には「Field Study」（現地調査）と番号が添えてあります。この動と静の対比が、ふとしたスナップを現地調査の記録に変えています。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "「水彩の手描き」とだけ書くと、水の多い水彩や滑らかなデジタルイラストになりがちです。コツは、線と色の役割を分けることです。繊細な線は構造だけを担い、被写体は3〜4色のアクリルのベタ塗りで形作ります。紙の目とかすれた縁を残して、水彩のにじみは入れないとはっきり書いておきます。",
+    "trick_prompt": "粗い生成り色の紙に描くミニマルな手描きイラスト、被写体は小さく中央に配置。繊細な手描きの線で構造を描き、4色以内のアクリルのベタ塗りで被写体を形作る。紙の目とわずかに不規則な縁を残す。水彩のにじみ、滑らかなデジタルイラスト風は避ける。",
+    "when": "動きがのびやかで、色のすっきりした写真に合います。走る人、青い壁と白い窓、横顔のポートレートはもちろん、名画に応用しても楽しめます。",
+    "tagline": "写真を小さな被写体1つに凝縮し、余白を広く取った紙面に置いて、アートブックの表紙のように仕上げます。",
     "look": "写真のいちばん大事な主役を思い切って簡略化し、細くて少し不安定な手描き線で構造を示し、少数のはっきりしたアクリルのベタ塗りで形を立ち上げるので、一目でそれとわかります。主役はデザインの一割から二割ほどで、まわりはざらりとした白い紙や淡い紙の大きな余白、環境は線一本や色面一つでほのめかす程度です。色は写真から四色以内にしぼり、紙の粒子、手塗りの跡、不揃いな縁を残します。文字は少なくゆったりと、タイトル、モノの名前、地名、年号、番号、短い一言などを置きます。",
     "traits": [
-      "80〜90% の余白",
-      "細い手描き線",
-      "四色以内",
+      "80〜90%の余白",
+      "繊細な手描きの線",
+      "4色以内",
       "アクリルのベタ塗り",
-      "表紙"
+      "表紙デザイン"
     ],
     "good": [
       "主役が一つで輪郭のわかりやすい写真：自転車、灯台、犬、椅子",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "여백의 소극장",
-    "tagline": "사진을 작은 주인공 하나로 줄여 넓은 종이 여백에 두어 아트북 표지처럼 만듭니다.",
+    "name": "거친 종이 선화 · 아크릴 평면 채색 · 아트북 케이스",
+    "old_name": "여백의 소극장",
+    "open": "거친 미색 종이 한가운데에 작은 컬러 손그림이 콕 놓여 있어요. 가는 선으로 윤곽을 잡고, 서너 가지 색의 아크릴 평면 채색으로 또렷하게 채워 넣었어요.",
+    "points": [
+      {
+        "title": "파란 벽이 거친 코튼지 카드로",
+        "text": "흰 창문 사진 속 파란 벽이, 그림에서는 가장자리가 거친 작은 파란 아크릴 색면 하나로 줄어들었어요. 드라이 브러시로 칠한 물감 사이로 거친 종이 결이 그대로 드러나요. 질감을 이렇게 바꾸니 서점에 놓인 거친 코튼지 카드처럼, 만지면 물기 없이 살짝 까슬할 것 같아요.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "달리기를 현장 조사로",
+        "text": "장미를 안고 있는 사람을 그린 그림은 경쾌한 장면과 달리 아래 글씨가 꽤 진지해요. 그 사람이 공중에 뜬 채 앞으로 달려가는데, 밑에는 'Field Study'(현장 조사)라는 말과 번호가 적혀 있거든요. 이렇게 움직임과 정적인 글씨를 맞세우니, 순간을 포착한 장면이 한 편의 현장 조사 기록처럼 보여요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "'수채화 손그림'이라고만 적으면 번지는 수채화나 매끄러운 디지털 일러스트로 빠지기 쉬워요. 역할을 딱 나눠 주면 돼요. 가는 선은 구조만 잡고, 주 피사체는 서너 가지 아크릴 평면 채색으로 채우라고 적은 뒤 종이 결과 거친 가장자리를 살리고 수채화 번짐은 빼 달라고 못 박아 두세요.",
+    "trick_prompt": "거친 미색 종이 배경의 미니멀 손그림, 주 피사체를 중앙에 작게 배치함. 가는 손그림 선으로 구조를 잡고, 4가지 이하의 아크릴 평면 채색 면으로 주 피사체를 채움. 종이 결과 거친 가장자리를 살리고, 수채화 번짐과 매끄러운 디지털 일러스트 느낌은 피함.",
+    "when": "동작이 시원하고 색이 깔끔한 사진에 잘 어울려요. 달리는 사람, 파란 벽과 흰 창문, 옆모습 인물 사진이나 명화에 써 봐도 좋아요.",
+    "tagline": "사진을 작은 피사체 하나로 단순화해 넓은 종이 여백에 놓으니 아트북 표지 같습니다.",
     "look": "사진의 핵심 주인공을 과감히 덜어 내고, 가늘고 조금 불안정한 손그림 선으로 구조를 짚은 뒤 선명하고 온전한 아크릴 평면 색 몇 개로 형태를 세워 한눈에 알아보게 합니다. 주인공은 디자인의 10~20%만 차지하고, 둘레는 거친 흰 종이나 연한 종이의 넓은 여백이며, 환경은 선 한 줄이나 색면 하나로만 암시합니다. 색은 사진에서 네 가지 이하로 줄이고 종이 결, 손으로 칠한 흔적, 고르지 않은 가장자리를 남깁니다. 글자는 적고 여유 있게, 제목, 대상 이름, 장소, 연도, 번호, 짧은 문장 등을 둡니다.",
     "traits": [
-      "80~90% 여백",
-      "가는 손선",
-      "네 가지 색 이하",
+      "80–90% 여백",
+      "가는 손그림 선",
+      "4가지 색 이하",
       "아크릴 평면 채색",
-      "표지"
+      "표지 디자인"
     ],
     "good": [
       "주인공이 하나이고 윤곽이 알아보기 쉬운 사진: 자전거, 등대, 강아지, 의자",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مسرح الفراغ الصغير",
-    "tagline": "يختزل الصورة في عنصر صغير واحد وسط مساحة واسعة من الورق، كغلاف كتاب فني.",
+    "name": "خطوط رفيعة على ورق خشن · تلوين مسطح بالأكريليك · حافظة كتاب",
+    "old_name": "مسرح الفراغ الصغير",
+    "open": "في وسط ورق أبيض كريمي خشن، تستقر رسمة يدوية ملوّنة صغيرة. تحدّد خطوط رفيعة محيط الشكل، ثم تكسوه ثلاث أو أربع مساحات لونية صريحة بالتلوين المسطح بالأكريليك.",
+    "points": [
+      {
+        "title": "الجدار الأزرق يتحوّل إلى بطاقة ورق قطني خشن",
+        "text": "في صورة النافذة البيضاء، يُختزل الجدار الأزرق في قطعة مربعة صغيرة من الأكريليك الأزرق بحواف غير منتظمة. لا يخفي الطلاء بالفرشاة شبه الجافة حبيبات الورق الخشن تحته. هذا التبديل في الخامة يجعل الرسمة تشبه بطاقة ورق قطني من متجر كتب، ذات ملمس جاف فيه خشونة خفيفة.",
+        "sample": "sample-03.jpg"
+      },
+      {
+        "title": "تحويل الركض إلى دراسة ميدانية",
+        "text": "في صورة باقة الورود، يحتضنها الشخص وينطلق راكضاً وقدماه في الهواء، بينما تظهر في الأسفل عبارة «Field Study» (دراسة ميدانية) مع رقم. كلما زادت حيوية الرسم، زادت جدية الكلمات تحته. هذا التقابل بين الحركة والسكون يحوّل لقطة عفوية إلى دراسة ميدانية.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "إذا كتبت «رسم مائي يدوي» فقط، يسهل أن تخرج النتيجة كألوان مائية رطبة أو رسوم رقمية ملساء. يكفي توزيع الأدوار بوضوح: الخطوط الرفيعة ترسم البنية فقط، وثلاث أو أربع مساحات من التلوين المسطح بالأكريليك تبني الموضوع، مع إبقاء حبيبات الورق والحواف غير المنتظمة، واستبعاد انتشار الألوان المائية صراحةً.",
+    "trick_prompt": "رسم يدوي بسيط على ورق أبيض كريمي خشن، والموضوع صغير في الوسط. خطوط يدوية رفيعة تحدّد البنية، وما لا يزيد على أربع مساحات من التلوين المسطح بالأكريليك يبني الموضوع. حافظ على حبيبات الورق والحواف غير المنتظمة، وتجنّب انتشار الألوان المائية والطابع الرقمي الأملس.",
+    "when": "الصور ذات الحركة المنطلقة والألوان النقية: شخص يركض، جدار أزرق بنافذة بيضاء، بورتريه جانبي. كما تصلح اللوحات الشهيرة.",
+    "tagline": "يختزل الصورة في موضوع صغير واحد وسط مساحة واسعة من بياض الورق، كغلاف كتاب فني.",
     "look": "يُجرَّد العنصر الأهم في الصورة من الزوائد، وتُرسم بنيته بخطوط يد رفيعة غير ثابتة قليلاً، ثم يُبنى ببضع مساحات واضحة مكتملة من الأكريليك المسطّح، فيُعرف من النظرة الأولى. لا يشغل إلا عُشر التصميم إلى خُمسه، وتحيط به مساحة واسعة من ورق أبيض خشن أو فاتح، ولا يُلمَّح إلى المكان إلا بخط أو مساحة لون واحدة. تُختصر ألوان الصورة في أربعة على الأكثر، مع حبيبات الورق وآثار الطلاء اليدوي والحواف غير المنتظمة. النص قليل ومتباعد: عنوان أو اسم الشيء أو مكان أو سنة أو رقم أو جملة قصيرة.",
     "traits": [
-      "فراغ بنسبة 80–90%",
-      "خط يد رفيع",
-      "أربعة ألوان أو أقل",
-      "أكريليك مسطّح",
-      "تصميم الأغلفة"
+      "مساحة بيضاء بنسبة 80–90%",
+      "خطوط يدوية رفيعة",
+      "أربعة ألوان كحد أقصى",
+      "تلوين مسطح بالأكريليك",
+      "تصميم غلاف"
     ],
     "good": [
       "صور فيها عنصر واحد بحدود واضحة: دراجة، منارة، كلب، كرسي",

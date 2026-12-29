@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-006"
   short_description: "粗纸细线画·丙烯平涂·艺术书函套：把照片提炼成小主体、大留白、丙烯平涂的纸感艺术书封"
-  default_prompt: "Use $xxd-panel-006 to turn my photo into Negative-Space Theater artwork."
+  default_prompt: "Use $xxd-panel-006 to turn my photo into Rough-Paper Line Art artwork."
 
 policy:
   allow_implicit_invocation: true
